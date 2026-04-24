@@ -1,0 +1,16 @@
+{
+  "name": "finbot",
+  "version": "1.0.0",
+  "description": "Bot de controle financeiro via WhatsApp",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "lowdb": "^7.0.1",
+    "pino": "^9.2.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
